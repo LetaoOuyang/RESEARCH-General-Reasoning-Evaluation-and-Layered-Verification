@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 776 296" role="img" aria-labelledby="name summary">
+<title id="name">Two ways a grader can be wrong</title>
+<desc id="summary">Final-answer matching accepts 1,800 flawed submissions. Exact reference-path matching rejects 600 valid proofs. Certificate verification makes neither error on this controlled test.</desc>
+<style>
+  text { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; font-variant-numeric: tabular-nums }
+  .serif { font-family: Georgia, "Times New Roman", serif }
+  .sheet { fill: #f8f9fa }
+  .ink { fill: #33343b; color: #33343b }
+  .slate { fill: #48547c; color: #48547c }
+  .quiet { fill: #566177; color: #566177 }
+  .blue { fill: #749dd0; color: #749dd0 }
+  .soft { fill: #cfe7f8; color: #cfe7f8 }
+  .gray { fill: #aaa59f; color: #aaa59f }
+  .rail { fill: #d6deea; color: #d6deea }
+  .pale { fill: #e6edf6; color: #e6edf6 }
+  @media (prefers-color-scheme: dark) {
+    .sheet { fill: #171c26 }
+    .ink { fill: #f2f5fa; color: #f2f5fa }
+    .slate { fill: #cfe7f8; color: #cfe7f8 }
+    .quiet { fill: #b2bed2; color: #b2bed2 }
+    .blue { fill: #749dd0; color: #749dd0 }
+    .soft { fill: #48547c; color: #48547c }
+    .rail { fill: #3c465b; color: #3c465b }
+    .pale { fill: #293247; color: #293247 }
+  }
+</style>
+<rect width="776" height="296" rx="12" class="sheet"/>
+<text x="32" y="43" class="ink serif" font-size="29" font-weight="400" text-anchor="start">Two ways a grader can be wrong</text>
+<text x="33" y="74" class="quiet" font-size="18" font-weight="400" text-anchor="start">Controlled test   ·   2,400 flawed submissions and 1,200 valid proofs</text>
+<path d="M32 96L744 96" class="rail" fill="none" stroke="currentColor" stroke-width="1"/>
+<text x="218" y="130" class="quiet" font-size="18" font-weight="600" text-anchor="start">Flawed work accepted</text>
+<text x="503" y="130" class="quiet" font-size="18" font-weight="600" text-anchor="start">Valid proofs rejected</text>
+<path d="M477 118L477 269" class="rail" fill="none" stroke="currentColor" stroke-width="1"/>
+<text x="32" y="170" class="ink" font-size="19" font-weight="400" text-anchor="start">Final answer</text>
+<rect x="218" y="156" width="142" height="14" class="pale" rx="2"/>
+<rect x="218" y="156" width="106.5" height="14" class="gray" rx="2"/>
+<text x="458" y="170" class="ink" font-size="20" font-weight="600" text-anchor="end">1,800</text>
+<rect x="503" y="156" width="142" height="14" class="pale" rx="2"/>
+<rect x="503" y="154" width="2" height="18" class="slate" rx="0"/>
+<text x="743" y="170" class="ink" font-size="20" font-weight="600" text-anchor="end">0</text>
+<text x="32" y="219" class="ink" font-size="19" font-weight="400" text-anchor="start">Reference path</text>
+<rect x="218" y="205" width="142" height="14" class="pale" rx="2"/>
+<rect x="218" y="203" width="2" height="18" class="slate" rx="0"/>
+<text x="458" y="219" class="ink" font-size="20" font-weight="600" text-anchor="end">0</text>
+<rect x="503" y="205" width="142" height="14" class="pale" rx="2"/>
+<rect x="503" y="205" width="71" height="14" class="blue" rx="2"/>
+<text x="743" y="219" class="ink" font-size="20" font-weight="600" text-anchor="end">600</text>
+<text x="32" y="268" class="ink" font-size="19" font-weight="600" text-anchor="start">Certificate</text>
+<rect x="218" y="254" width="142" height="14" class="pale" rx="2"/>
+<rect x="218" y="252" width="2" height="18" class="slate" rx="0"/>
+<text x="458" y="268" class="slate" font-size="20" font-weight="600" text-anchor="end">0</text>
+<rect x="503" y="254" width="142" height="14" class="pale" rx="2"/>
+<rect x="503" y="252" width="2" height="18" class="slate" rx="0"/>
+<text x="743" y="268" class="slate" font-size="20" font-weight="600" text-anchor="end">0</text>
+</svg>
