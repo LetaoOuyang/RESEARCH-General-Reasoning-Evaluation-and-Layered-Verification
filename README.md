@@ -8,7 +8,15 @@
 
 In a controlled test of 3,600 submissions, the certificate verifier I built **accepted all 1,200 valid proofs and rejected all 2,400 flawed submissions** without consulting a reference solution.
 
-<p><a name="research-map"></a><a href="docs/research-route.md" title="Follow the complete argument"><img src="assets/readme/research-map.svg" alt="How can a grader accept a different proof? 1,800 flawed submissions still reported the right value. Check how each claim follows from its premises. A fixed reference path rejected 600 valid proofs by elimination. Let different methods satisfy the same obligations. One false step breaks its descendants’ support. Other branches can stand. Certify each branch on its own evidence. The verifier kept all 1,200 valid proofs across both methods and rejected all 2,400 flawed ones." width="100%" height="536" align="top"></a></p>
+<p><a name="research-map"></a><a href="https://theodore-ouyang-research-atlas.jiligualapiqiu.chatgpt.site/?study=proof-verification" title="Explore this study in the Research Atlas"><img src="assets/readme/research-map.svg" alt="How can a grader accept a different proof? 1,800 flawed submissions still reported the right value. Check how each claim follows from its premises. A fixed reference path rejected 600 valid proofs by elimination. Let different methods satisfy the same obligations. One false step breaks its descendants’ support. Other branches can stand. Certify each branch on its own evidence. The verifier kept all 1,200 valid proofs across both methods and rejected all 2,400 flawed ones." width="100%" height="536" align="top"></a><br>
+<a href="https://theodore-ouyang-research-atlas.jiligualapiqiu.chatgpt.site/?study=proof-verification&amp;step=R6#path" title="Trace the decision in the interactive atlas"><img src="assets/readme/atlas.svg" alt="Explore the interactive atlas · Expert review" width="100%" height="66" align="top"></a></p>
+
+<details>
+<summary>How much work still needs a specialist?</summary>
+
+I used a published first-error detection rate of **52.87%** as the screening sensitivity in a calculation. To keep false acceptance at 5%, specialists would still have to check about **89% of unflagged work** at random. That calculation gave the model a screening role and left disputed steps to specialists.
+
+</details>
 
 <details>
 <summary>Full research map · 40 steps and 38 connections</summary>
