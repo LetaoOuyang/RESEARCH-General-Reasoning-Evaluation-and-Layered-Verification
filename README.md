@@ -2,11 +2,22 @@
 
 # General Reasoning Evaluation and Layered Verification
 
-**Letao (Theodore) Ouyang** · Researcher · Duke University × Frontier AI Research Laboratory · September 2023 – September 2026
+**Letao (Theodore) Ouyang** · Researcher · Duke University × Frontier AI Research Laboratory · September 2023 – September 2026
 
-[Article](manuscript/general-reasoning-evaluation-and-layered-verification.md) · [PDF](paper/paper.pdf) · [Reproduce](reproduce/README.md) · [Code](reproduce/run_all.py) · [Results](reproduce/results.md)
+<p><a href="manuscript/general-reasoning-evaluation-and-layered-verification.md" title="Article"><img src="assets/readme/article.svg" alt="Article" width="20%" height="48" align="top"></a><a href="paper/paper.pdf" title="PDF"><img src="assets/readme/pdf.svg" alt="PDF" width="14%" height="48" align="top"></a><a href="reproduce/README.md" title="Reproduce"><img src="assets/readme/reproduce.svg" alt="Reproduce" width="27%" height="48" align="top"></a><a href="reproduce/run_all.py" title="Code"><img src="assets/readme/code.svg" alt="Code" width="17%" height="48" align="top"></a><a href="reproduce/results.md" title="Results"><img src="assets/readme/results.svg" alt="Results" width="22%" height="48" align="top"></a></p>
 
 In a controlled test of 3,600 submissions, the certificate verifier I built **accepted all 1,200 valid proofs and rejected all 2,400 flawed submissions** without consulting a reference solution.
+
+<p><a name="research-map"></a><a href="docs/research-route.md" title="Follow the complete argument"><img src="assets/readme/research-map.svg" alt="How can a grader accept a different proof? 1,800 flawed submissions still reported the right value. Check how each claim follows from its premises. A fixed reference path rejected 600 valid proofs by elimination. Let different methods satisfy the same obligations. One false step breaks its descendants’ support. Other branches can stand. Certify each branch on its own evidence. The verifier kept all 1,200 valid proofs across both methods and rejected all 2,400 flawed ones." width="100%" height="536" align="top"></a></p>
+
+<details>
+<summary>Full research map · 40 steps and 38 connections</summary>
+
+<p><a href="assets/route.webp"><img src="assets/route.webp" alt="How can a grader accept a different proof? The full network links 40 steps of the argument. The accompanying research notes explain each connection." width="100%"></a></p>
+
+[Read the reasoning behind each connection](docs/research-route.md)
+
+</details>
 
 I constructed the test in exact rational arithmetic across 600 families of strongly convex quadratic programs. Each family has two valid proofs, one using Lagrange multipliers and one eliminating the equality constraints. Three of its four deliberately flawed submissions still report the exact optimal value.
 
@@ -47,14 +58,18 @@ The [research route](docs/research-route.md) traces how the findings changed the
 
 I developed this approach through a Duke University collaboration with a frontier AI research laboratory. The public [test set](reproduce/certificates.py) uses controlled cases. The partner’s identity and production records are covered by a nondisclosure agreement.
 
-[Derivations](docs/derivations.md) · [Route diagram](assets/route.webp)
+<details>
+<summary>Proofs and research notes</summary>
+
+- [Derivations](docs/derivations.md)
+- [Research notes](docs/research-route.md)
+
+</details>
 
 ## Citation
 
-Letao (Theodore) Ouyang, *General Reasoning Evaluation and Layered Verification* (Duke University, 2026),
-<https://www.theodoreoy.com/experience/general-reasoning-evaluation-and-layered-verification/>. See
-[CITATION.cff](CITATION.cff).
+Letao (Theodore) Ouyang, [*General Reasoning Evaluation and Layered Verification*](https://www.theodoreoy.com/experience/general-reasoning-evaluation-and-layered-verification/) (Duke University, 2026). See [CITATION.cff](CITATION.cff).
 
-[theodore.oy2025@gmail.com](mailto:theodore.oy2025@gmail.com) · [10@alumni.duke.edu](mailto:10@alumni.duke.edu)
+<p align="center"><sub><a href="mailto:theodore.oy2025@gmail.com">theodore.oy2025@gmail.com</a> · <a href="mailto:10@alumni.duke.edu">10@alumni.duke.edu</a></sub></p>
 
 © Letao (Theodore) Ouyang. All rights reserved.

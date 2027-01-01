@@ -1,5 +1,7 @@
 # Reproduce the results
 
+<p><a href="../manuscript/general-reasoning-evaluation-and-layered-verification.md" title="Article"><img src="../assets/readme/guide/article.svg" alt="Article" width="23%" height="42" align="top"></a><a href="../README.md#research-map" title="Research map"><img src="../assets/readme/guide/open-map.svg" alt="Research map" width="34%" height="42" align="top"></a><a href="run_all.py" title="Code"><img src="../assets/readme/guide/code.svg" alt="Code" width="19%" height="42" align="top"></a><a href="results.md" title="Results"><img src="../assets/readme/guide/results.svg" alt="Results" width="24%" height="42" align="top"></a></p>
+
 Run the full comparison from the repository root with Python 3.12 or later. It uses only the standard library.
 
 ```bash

@@ -1,0 +1,368 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="536" role="img" aria-labelledby="title description">
+<title id="title">How can a grader accept a different proof?</title>
+<desc id="description">How can a grader accept a different proof? 1,800 flawed submissions still reported the right value. Check how each claim follows from its premises. A fixed reference path rejected 600 valid proofs by elimination. Let different methods satisfy the same obligations. One false step breaks its descendants’ support. Other branches can stand. Certify each branch on its own evidence. The verifier kept all 1,200 valid proofs across both methods and rejected all 2,400 flawed ones.</desc>
+<style>
+
+.page{fill:#f7f9fc}.ink{fill:#292f3b}.blue{fill:#48547c}.minor{fill:#516281}
+.pen{stroke:#48547c}.river{stroke:#749dd0}.wire{stroke:#92aad1}.hint{stroke:#bbcbe2}
+.mist{fill:#cfe7f8}.sea{fill:#749dd0}.mistline{fill:#dce5f1}
+.band{fill:#e7edf5}.white{fill:#fff}
+@media (prefers-color-scheme:dark){
+ .page{fill:#161d29}.ink{fill:#eff2f7}.blue{fill:#cfe7f8}.minor{fill:#b0c1d9}
+ .pen{stroke:#cfe7f8}.river{stroke:#92aad1}.wire{stroke:#647ea7}.hint{stroke:#384d70}
+ .mist{fill:#33466a}.sea{fill:#90b2de}.mistline{fill:#30435e}
+ .band{fill:#222f45}.white{fill:#151f30}
+}
+text{font-family:"Segoe UI",system-ui,sans-serif}
+.heading,.topic{font-family:Georgia,"Charter","Times New Roman",serif}
+.topic{font-weight:600}
+.caps{font-weight:650;letter-spacing:1.55px}
+.em{font-weight:600}
+.layout{display:none}
+.l0{display:inline}
+@media(min-width:298px){.l0{display:none}.l1{display:inline}}
+@media(min-width:342px){.l1{display:none}.l2{display:inline}}
+@media(min-width:412px){.l2{display:none}.l3{display:inline}}
+@media(min-width:530px){.l3{display:none}.l4{display:inline}}
+@media(min-width:690px){.l4{display:none}.l5{display:inline}}
+@media(min-width:810px){.l5{display:none}.l6{display:inline}}
+@media(min-width:968px){.l6{display:none}.l7{display:inline}}
+</style>
+<rect class="page" width="100%" height="100%"/>
+<g class="layout l0">
+<g transform="translate(16 13) scale(0.667)"><path d="M7 12H9Q12 12 12 9V8Q12 5 15 5H17M12 10V16Q12 19 15 19H17M7 12A2.5 2.5 0 1 1 2 12A2.5 2.5 0 1 1 7 12M22 5a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0M22 19a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0" fill="none" class="pen" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/></g>
+<svg x="40" y="25.0" width="1" height="1" overflow="visible"><text class="blue caps" font-size="10.6" text-anchor="start">RESEARCH MAP</text></svg>
+<svg x="16" y="54.0" width="1" height="1" overflow="visible"><text class="ink heading" font-size="18" text-anchor="start">How can a grader accept</text></svg>
+<svg x="16" y="75.06" width="1" height="1" overflow="visible"><text class="ink heading" font-size="18" text-anchor="start">a different proof?</text></svg>
+<path d="M20 88.06L20 437" fill="none" class="wire" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M20 104.06L42 104.06" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="20" cy="104.06" r="5.5" class="sea"/><circle cx="20" cy="104.06" r="3.6" class="page"/><circle cx="20" cy="104.06" r="2" class="blue"/>
+<svg x="52" y="109.06" width="1" height="1" overflow="visible"><text class="blue topic" font-size="14.75" text-anchor="start">Match the answer</text></svg>
+<svg x="52" y="130.89000000000001" width="1" height="1" overflow="visible"><text class="ink normal" font-size="12.75" text-anchor="start">1,800 flawed submissions still</text></svg>
+<svg x="52" y="147.72000000000003" width="1" height="1" overflow="visible"><text class="ink normal" font-size="12.75" text-anchor="start">reported the right value.</text></svg>
+<path d="M52 164.35h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="68" y="168.55" width="1" height="1" overflow="visible"><text class="blue em" font-size="12.75" text-anchor="start">Check how each claim</text></svg>
+<svg x="68" y="185.38000000000002" width="1" height="1" overflow="visible"><text class="blue em" font-size="12.75" text-anchor="start">follows from its premises.</text></svg>
+<path d="M20 221.373L42 221.373" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="20" cy="221.373" r="5.5" class="sea"/><circle cx="20" cy="221.373" r="3.6" class="page"/><circle cx="20" cy="221.373" r="2" class="blue"/>
+<svg x="52" y="226.37333333333333" width="1" height="1" overflow="visible"><text class="blue topic" font-size="14.75" text-anchor="start">Match one proof</text></svg>
+<svg x="52" y="247.05333333333334" width="1" height="1" overflow="visible"><text class="ink normal" font-size="12.25" text-anchor="start">A fixed reference path rejected</text></svg>
+<svg x="52" y="262.73333333333335" width="1" height="1" overflow="visible"><text class="ink normal" font-size="12.25" text-anchor="start">600 valid proofs by elimination.</text></svg>
+<path d="M52 278.213h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="68" y="282.41333333333336" width="1" height="1" overflow="visible"><text class="blue em" font-size="12.25" text-anchor="start">Let different methods satisfy</text></svg>
+<svg x="68" y="298.09333333333336" width="1" height="1" overflow="visible"><text class="blue em" font-size="12.25" text-anchor="start">the same obligations.</text></svg>
+<path d="M20 338.687L42 338.687" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="20" cy="338.687" r="5.5" class="sea"/><circle cx="20" cy="338.687" r="3.6" class="page"/><circle cx="20" cy="338.687" r="2" class="blue"/>
+<svg x="52" y="343.68666666666667" width="1" height="1" overflow="visible"><text class="blue topic" font-size="14.75" text-anchor="start">Check dependencies</text></svg>
+<svg x="52" y="364.0466666666667" width="1" height="1" overflow="visible"><text class="ink normal" font-size="12" text-anchor="start">One false step breaks its</text></svg>
+<svg x="52" y="379.4066666666667" width="1" height="1" overflow="visible"><text class="ink normal" font-size="12" text-anchor="start">descendants’ support. Other</text></svg>
+<svg x="52" y="394.76666666666665" width="1" height="1" overflow="visible"><text class="ink normal" font-size="12" text-anchor="start">branches can stand.</text></svg>
+<path d="M52 409.927h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="68" y="414.12666666666667" width="1" height="1" overflow="visible"><text class="blue em" font-size="12" text-anchor="start">Certify each branch on its</text></svg>
+<svg x="68" y="429.4866666666667" width="1" height="1" overflow="visible"><text class="blue em" font-size="12" text-anchor="start">own evidence.</text></svg>
+<rect class="band" width="100%" y="440" height="96"/>
+<path d="M20 436L20 452" fill="none" class="wire" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="20" cy="453" r="3" class="blue"/>
+<svg x="34" y="460.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="12.35" text-anchor="start">Controlled test</text></svg>
+<svg x="16" y="482.83" width="1" height="1" overflow="visible"><text class="ink normal" font-size="12.75" text-anchor="start">The verifier kept all 1,200 valid proofs</text></svg>
+<svg x="16" y="499.65999999999997" width="1" height="1" overflow="visible"><text class="ink normal" font-size="12.75" text-anchor="start">across both methods and rejected all</text></svg>
+<svg x="16" y="516.49" width="1" height="1" overflow="visible"><text class="ink normal" font-size="12.75" text-anchor="start">2,400 flawed ones.</text></svg>
+</g>
+<g class="layout l1">
+<g transform="translate(16 13) scale(0.667)"><path d="M7 12H9Q12 12 12 9V8Q12 5 15 5H17M12 10V16Q12 19 15 19H17M7 12A2.5 2.5 0 1 1 2 12A2.5 2.5 0 1 1 7 12M22 5a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0M22 19a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0" fill="none" class="pen" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/></g>
+<svg x="40" y="25.0" width="1" height="1" overflow="visible"><text class="blue caps" font-size="10.6" text-anchor="start">RESEARCH MAP</text></svg>
+<svg x="94.63%" y="25.0" width="1" height="1" overflow="visible"><text class="minor normal" font-size="11.6" text-anchor="end">3,600 submissions</text></svg>
+<svg x="16" y="54.0" width="1" height="1" overflow="visible"><text class="ink heading" font-size="19" text-anchor="start">How can a grader accept a</text></svg>
+<svg x="16" y="76.22999999999999" width="1" height="1" overflow="visible"><text class="ink heading" font-size="19" text-anchor="start">different proof?</text></svg>
+<path d="M20 89.23L20 437" fill="none" class="wire" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M20 105.23L42 105.23" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="20" cy="105.23" r="5.5" class="sea"/><circle cx="20" cy="105.23" r="3.6" class="page"/><circle cx="20" cy="105.23" r="2" class="blue"/>
+<svg x="52" y="110.22999999999999" width="1" height="1" overflow="visible"><text class="blue topic" font-size="15.3" text-anchor="start">Match the answer</text></svg>
+<svg x="52" y="132.786" width="1" height="1" overflow="visible"><text class="ink normal" font-size="13.3" text-anchor="start">1,800 flawed submissions still</text></svg>
+<svg x="52" y="150.342" width="1" height="1" overflow="visible"><text class="ink normal" font-size="13.3" text-anchor="start">reported the right value.</text></svg>
+<path d="M52 167.698h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="68" y="171.898" width="1" height="1" overflow="visible"><text class="blue em" font-size="13.3" text-anchor="start">Check how each claim follows</text></svg>
+<svg x="68" y="189.454" width="1" height="1" overflow="visible"><text class="blue em" font-size="13.3" text-anchor="start">from its premises.</text></svg>
+<path d="M20 222.153L42 222.153" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="20" cy="222.153" r="5.5" class="sea"/><circle cx="20" cy="222.153" r="3.6" class="page"/><circle cx="20" cy="222.153" r="2" class="blue"/>
+<svg x="52" y="227.1533333333333" width="1" height="1" overflow="visible"><text class="blue topic" font-size="15.3" text-anchor="start">Match one proof</text></svg>
+<svg x="52" y="249.70933333333332" width="1" height="1" overflow="visible"><text class="ink normal" font-size="13.3" text-anchor="start">A fixed reference path rejected 600</text></svg>
+<svg x="52" y="267.26533333333333" width="1" height="1" overflow="visible"><text class="ink normal" font-size="13.3" text-anchor="start">valid proofs by elimination.</text></svg>
+<path d="M52 284.621h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="68" y="288.8213333333333" width="1" height="1" overflow="visible"><text class="blue em" font-size="13.3" text-anchor="start">Let different methods satisfy the</text></svg>
+<svg x="68" y="306.3773333333333" width="1" height="1" overflow="visible"><text class="blue em" font-size="13.3" text-anchor="start">same obligations.</text></svg>
+<path d="M20 339.077L42 339.077" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="20" cy="339.077" r="5.5" class="sea"/><circle cx="20" cy="339.077" r="3.6" class="page"/><circle cx="20" cy="339.077" r="2" class="blue"/>
+<svg x="52" y="344.07666666666665" width="1" height="1" overflow="visible"><text class="blue topic" font-size="15.3" text-anchor="start">Check dependencies</text></svg>
+<svg x="52" y="364.8206666666667" width="1" height="1" overflow="visible"><text class="ink normal" font-size="12.3" text-anchor="start">One false step breaks its descendants’</text></svg>
+<svg x="52" y="380.5646666666667" width="1" height="1" overflow="visible"><text class="ink normal" font-size="12.3" text-anchor="start">support. Other branches can stand.</text></svg>
+<path d="M52 396.109h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="68" y="400.3086666666667" width="1" height="1" overflow="visible"><text class="blue em" font-size="12.3" text-anchor="start">Certify each branch on its own</text></svg>
+<svg x="68" y="416.0526666666667" width="1" height="1" overflow="visible"><text class="blue em" font-size="12.3" text-anchor="start">evidence.</text></svg>
+<rect class="band" width="100%" y="440" height="96"/>
+<path d="M20 436L20 452" fill="none" class="wire" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="20" cy="453" r="3" class="blue"/>
+<svg x="34" y="460.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="12.9" text-anchor="start">Controlled test</text></svg>
+<svg x="16" y="483.556" width="1" height="1" overflow="visible"><text class="ink normal" font-size="13.3" text-anchor="start">The verifier kept all 1,200 valid proofs</text></svg>
+<svg x="16" y="501.11199999999997" width="1" height="1" overflow="visible"><text class="ink normal" font-size="13.3" text-anchor="start">across both methods and rejected all 2,400</text></svg>
+<svg x="16" y="518.668" width="1" height="1" overflow="visible"><text class="ink normal" font-size="13.3" text-anchor="start">flawed ones.</text></svg>
+</g>
+<g class="layout l2">
+<g transform="translate(21 13) scale(0.667)"><path d="M7 12H9Q12 12 12 9V8Q12 5 15 5H17M12 10V16Q12 19 15 19H17M7 12A2.5 2.5 0 1 1 2 12A2.5 2.5 0 1 1 7 12M22 5a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0M22 19a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0" fill="none" class="pen" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/></g>
+<svg x="45" y="25.0" width="1" height="1" overflow="visible"><text class="blue caps" font-size="10.6" text-anchor="start">RESEARCH MAP</text></svg>
+<svg x="93.86%" y="25.0" width="1" height="1" overflow="visible"><text class="minor normal" font-size="11.6" text-anchor="end">3,600 submissions</text></svg>
+<svg x="21" y="54.0" width="1" height="1" overflow="visible"><text class="ink heading" font-size="21" text-anchor="start">How can a grader accept a</text></svg>
+<svg x="21" y="78.57" width="1" height="1" overflow="visible"><text class="ink heading" font-size="21" text-anchor="start">different proof?</text></svg>
+<path d="M25 91.57L25 437" fill="none" class="wire" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M25 107.57L57 107.57" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="25" cy="107.57" r="5.5" class="sea"/><circle cx="25" cy="107.57" r="3.6" class="page"/><circle cx="25" cy="107.57" r="2" class="blue"/>
+<svg x="67" y="112.57" width="1" height="1" overflow="visible"><text class="blue topic" font-size="16.2" text-anchor="start">Match the answer</text></svg>
+<svg x="90%" y="106.57" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(0.54) translate(-36 -21)"><path d="M15 14H57M15 28H57" fill="none" class="pen" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="28" cy="14" r="4" class="sea"/><circle cx="44" cy="28" r="4" class="blue"/></g></g></svg>
+<svg x="67" y="136.314" width="1" height="1" overflow="visible"><text class="ink normal" font-size="14.2" text-anchor="start">1,800 flawed submissions still</text></svg>
+<svg x="67" y="155.058" width="1" height="1" overflow="visible"><text class="ink normal" font-size="14.2" text-anchor="start">reported the right value.</text></svg>
+<path d="M67 173.602h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="83" y="177.802" width="1" height="1" overflow="visible"><text class="blue em" font-size="14.2" text-anchor="start">Check how each claim follows</text></svg>
+<svg x="83" y="196.546" width="1" height="1" overflow="visible"><text class="blue em" font-size="14.2" text-anchor="start">from its premises.</text></svg>
+<path d="M25 223.713L57 223.713" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="25" cy="223.713" r="5.5" class="sea"/><circle cx="25" cy="223.713" r="3.6" class="page"/><circle cx="25" cy="223.713" r="2" class="blue"/>
+<svg x="67" y="228.7133333333333" width="1" height="1" overflow="visible"><text class="blue topic" font-size="16.2" text-anchor="start">Match one proof</text></svg>
+<svg x="90%" y="222.7133333333333" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(0.54) translate(-36 -21)"><path d="M8 21H24C37 21 32 8 46 8H62" fill="none" class="pen" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><path d="M24 21C37 21 32 34 46 34H62" fill="none" class="river" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="8" cy="21" r="4" class="blue"/><circle cx="62" cy="8" r="4" class="blue"/><circle cx="62" cy="34" r="4" class="sea"/></g></g></svg>
+<svg x="67" y="252.4573333333333" width="1" height="1" overflow="visible"><text class="ink normal" font-size="14.2" text-anchor="start">A fixed reference path rejected 600</text></svg>
+<svg x="67" y="271.2013333333333" width="1" height="1" overflow="visible"><text class="ink normal" font-size="14.2" text-anchor="start">valid proofs by elimination.</text></svg>
+<path d="M67 289.745h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="83" y="293.94533333333334" width="1" height="1" overflow="visible"><text class="blue em" font-size="14.2" text-anchor="start">Let different methods satisfy the</text></svg>
+<svg x="83" y="312.68933333333337" width="1" height="1" overflow="visible"><text class="blue em" font-size="14.2" text-anchor="start">same obligations.</text></svg>
+<path d="M25 339.857L57 339.857" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="25" cy="339.857" r="5.5" class="sea"/><circle cx="25" cy="339.857" r="3.6" class="page"/><circle cx="25" cy="339.857" r="2" class="blue"/>
+<svg x="67" y="344.8566666666667" width="1" height="1" overflow="visible"><text class="blue topic" font-size="16.2" text-anchor="start">Check dependencies</text></svg>
+<svg x="90%" y="338.8566666666667" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(0.54) translate(-36 -21)"><path d="M9 21L33 8L61 4M33 8L61 16M9 21L33 34" fill="none" class="pen" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><path d="M33 34L61 28M33 34L61 40" fill="none" class="river" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="9" cy="21" r="3" class="blue"/><circle cx="33" cy="8" r="3" class="blue"/><circle cx="61" cy="4" r="3" class="blue"/><circle cx="61" cy="16" r="3" class="blue"/><circle cx="61" cy="28" r="3" class="sea"/><circle cx="61" cy="40" r="3" class="sea"/><path d="M29 30L37 38M37 30L29 38" fill="none" class="pen" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></g></g></svg>
+<svg x="67" y="367.3926666666667" width="1" height="1" overflow="visible"><text class="ink normal" font-size="13.7" text-anchor="start">One false step breaks its descendants’</text></svg>
+<svg x="67" y="384.9286666666667" width="1" height="1" overflow="visible"><text class="ink normal" font-size="13.7" text-anchor="start">support. Other branches can stand.</text></svg>
+<path d="M67 402.265h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="83" y="406.4646666666667" width="1" height="1" overflow="visible"><text class="blue em" font-size="13.7" text-anchor="start">Certify each branch on its own</text></svg>
+<svg x="83" y="424.0006666666667" width="1" height="1" overflow="visible"><text class="blue em" font-size="13.7" text-anchor="start">evidence.</text></svg>
+<rect class="band" width="100%" y="440" height="96"/>
+<path d="M25 436L25 452" fill="none" class="wire" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="25" cy="453" r="3" class="blue"/>
+<svg x="39" y="460.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="13.8" text-anchor="start">Controlled test</text></svg>
+<svg x="21" y="484.744" width="1" height="1" overflow="visible"><text class="ink normal" font-size="14.2" text-anchor="start">The verifier kept all 1,200 valid proofs across</text></svg>
+<svg x="21" y="503.48800000000006" width="1" height="1" overflow="visible"><text class="ink normal" font-size="14.2" text-anchor="start">both methods and rejected all 2,400 flawed</text></svg>
+<svg x="21" y="522.232" width="1" height="1" overflow="visible"><text class="ink normal" font-size="14.2" text-anchor="start">ones.</text></svg>
+</g>
+<g class="layout l3">
+<g transform="translate(21 13) scale(0.667)"><path d="M7 12H9Q12 12 12 9V8Q12 5 15 5H17M12 10V16Q12 19 15 19H17M7 12A2.5 2.5 0 1 1 2 12A2.5 2.5 0 1 1 7 12M22 5a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0M22 19a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0" fill="none" class="pen" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/></g>
+<svg x="45" y="25.0" width="1" height="1" overflow="visible"><text class="blue caps" font-size="10.6" text-anchor="start">RESEARCH MAP</text></svg>
+<svg x="94.90%" y="25.0" width="1" height="1" overflow="visible"><text class="minor normal" font-size="11.6" text-anchor="end">3,600 submissions</text></svg>
+<svg x="21" y="54.0" width="1" height="1" overflow="visible"><text class="ink heading" font-size="22" text-anchor="start">How can a grader accept a</text></svg>
+<svg x="21" y="79.74" width="1" height="1" overflow="visible"><text class="ink heading" font-size="22" text-anchor="start">different proof?</text></svg>
+<path d="M25 92.74L25 437" fill="none" class="wire" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M25 108.74L57 108.74" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="25" cy="108.74" r="5.5" class="sea"/><circle cx="25" cy="108.74" r="3.6" class="page"/><circle cx="25" cy="108.74" r="2" class="blue"/>
+<svg x="67" y="113.74" width="1" height="1" overflow="visible"><text class="blue topic" font-size="17" text-anchor="start">Match the answer</text></svg>
+<svg x="90%" y="107.74" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(0.66) translate(-36 -21)"><path d="M15 14H57M15 28H57" fill="none" class="pen" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="28" cy="14" r="4" class="sea"/><circle cx="44" cy="28" r="4" class="blue"/></g></g></svg>
+<svg x="67" y="137.62" width="1" height="1" overflow="visible"><text class="ink normal" font-size="14.75" text-anchor="start">1,800 flawed submissions still reported the</text></svg>
+<svg x="67" y="156.5" width="1" height="1" overflow="visible"><text class="ink normal" font-size="14.75" text-anchor="start">right value.</text></svg>
+<path d="M67 175.18h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="83" y="179.38" width="1" height="1" overflow="visible"><text class="blue em" font-size="14.75" text-anchor="start">Check how each claim follows from its</text></svg>
+<svg x="83" y="198.26" width="1" height="1" overflow="visible"><text class="blue em" font-size="14.75" text-anchor="start">premises.</text></svg>
+<path d="M25 224.493L57 224.493" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="25" cy="224.493" r="5.5" class="sea"/><circle cx="25" cy="224.493" r="3.6" class="page"/><circle cx="25" cy="224.493" r="2" class="blue"/>
+<svg x="67" y="229.49333333333334" width="1" height="1" overflow="visible"><text class="blue topic" font-size="17" text-anchor="start">Match one proof</text></svg>
+<svg x="90%" y="223.49333333333334" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(0.66) translate(-36 -21)"><path d="M8 21H24C37 21 32 8 46 8H62" fill="none" class="pen" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><path d="M24 21C37 21 32 34 46 34H62" fill="none" class="river" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="8" cy="21" r="4" class="blue"/><circle cx="62" cy="8" r="4" class="blue"/><circle cx="62" cy="34" r="4" class="sea"/></g></g></svg>
+<svg x="67" y="253.37333333333333" width="1" height="1" overflow="visible"><text class="ink normal" font-size="14.75" text-anchor="start">A fixed reference path rejected 600 valid proofs</text></svg>
+<svg x="67" y="272.25333333333333" width="1" height="1" overflow="visible"><text class="ink normal" font-size="14.75" text-anchor="start">by elimination.</text></svg>
+<path d="M67 290.933h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="83" y="295.1333333333333" width="1" height="1" overflow="visible"><text class="blue em" font-size="14.75" text-anchor="start">Let different methods satisfy the same</text></svg>
+<svg x="83" y="314.0133333333333" width="1" height="1" overflow="visible"><text class="blue em" font-size="14.75" text-anchor="start">obligations.</text></svg>
+<path d="M25 340.247L57 340.247" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="25" cy="340.247" r="5.5" class="sea"/><circle cx="25" cy="340.247" r="3.6" class="page"/><circle cx="25" cy="340.247" r="2" class="blue"/>
+<svg x="67" y="345.24666666666667" width="1" height="1" overflow="visible"><text class="blue topic" font-size="17" text-anchor="start">Check dependencies</text></svg>
+<svg x="90%" y="339.24666666666667" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(0.66) translate(-36 -21)"><path d="M9 21L33 8L61 4M33 8L61 16M9 21L33 34" fill="none" class="pen" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><path d="M33 34L61 28M33 34L61 40" fill="none" class="river" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="9" cy="21" r="3" class="blue"/><circle cx="33" cy="8" r="3" class="blue"/><circle cx="61" cy="4" r="3" class="blue"/><circle cx="61" cy="16" r="3" class="blue"/><circle cx="61" cy="28" r="3" class="sea"/><circle cx="61" cy="40" r="3" class="sea"/><path d="M29 30L37 38M37 30L29 38" fill="none" class="pen" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></g></g></svg>
+<svg x="67" y="370.0466666666667" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="start">One false step breaks its descendants’</text></svg>
+<svg x="67" y="389.8466666666667" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="start">support. Other branches can stand.</text></svg>
+<path d="M67 409.447h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="83" y="413.64666666666665" width="1" height="1" overflow="visible"><text class="blue em" font-size="15" text-anchor="start">Certify each branch on its own evidence.</text></svg>
+<rect class="band" width="100%" y="440" height="96"/>
+<path d="M25 436L25 452" fill="none" class="wire" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="25" cy="453" r="3" class="blue"/>
+<svg x="39" y="460.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="14.6" text-anchor="start">Controlled test</text></svg>
+<svg x="21" y="485.8" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="start">The verifier kept all 1,200 valid proofs across both</text></svg>
+<svg x="21" y="505.6" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="start">methods and rejected all 2,400 flawed ones.</text></svg>
+</g>
+<g class="layout l4">
+<g transform="translate(21 13) scale(0.667)"><path d="M7 12H9Q12 12 12 9V8Q12 5 15 5H17M12 10V16Q12 19 15 19H17M7 12A2.5 2.5 0 1 1 2 12A2.5 2.5 0 1 1 7 12M22 5a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0M22 19a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0" fill="none" class="pen" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/></g>
+<svg x="45" y="25.0" width="1" height="1" overflow="visible"><text class="blue caps" font-size="10.6" text-anchor="start">RESEARCH MAP</text></svg>
+<svg x="96.04%" y="25.0" width="1" height="1" overflow="visible"><text class="minor normal" font-size="11.6" text-anchor="end">3,600 submissions</text></svg>
+<svg x="21" y="54.0" width="1" height="1" overflow="visible"><text class="ink heading" font-size="24" text-anchor="start">How can a grader accept a different</text></svg>
+<svg x="21" y="82.08" width="1" height="1" overflow="visible"><text class="ink heading" font-size="24" text-anchor="start">proof?</text></svg>
+<path d="M25 95.08L25 442" fill="none" class="wire" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M25 111.08L57 111.08" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="25" cy="111.08" r="5.5" class="sea"/><circle cx="25" cy="111.08" r="3.6" class="page"/><circle cx="25" cy="111.08" r="2" class="blue"/>
+<svg x="67" y="116.08" width="1" height="1" overflow="visible"><text class="blue topic" font-size="18" text-anchor="start">Match the answer</text></svg>
+<svg x="90%" y="110.08" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(0.66) translate(-36 -21)"><path d="M15 14H57M15 28H57" fill="none" class="pen" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="28" cy="14" r="4" class="sea"/><circle cx="44" cy="28" r="4" class="blue"/></g></g></svg>
+<svg x="67" y="142.2" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16" text-anchor="start">1,800 flawed submissions still reported the right value.</text></svg>
+<path d="M67 163.12h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="83" y="167.32" width="1" height="1" overflow="visible"><text class="blue em" font-size="16" text-anchor="start">Check how each claim follows from its premises.</text></svg>
+<path d="M25 227.72L57 227.72" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="25" cy="227.72" r="5.5" class="sea"/><circle cx="25" cy="227.72" r="3.6" class="page"/><circle cx="25" cy="227.72" r="2" class="blue"/>
+<svg x="67" y="232.72" width="1" height="1" overflow="visible"><text class="blue topic" font-size="18" text-anchor="start">Match one proof</text></svg>
+<svg x="90%" y="226.72" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(0.66) translate(-36 -21)"><path d="M8 21H24C37 21 32 8 46 8H62" fill="none" class="pen" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><path d="M24 21C37 21 32 34 46 34H62" fill="none" class="river" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="8" cy="21" r="4" class="blue"/><circle cx="62" cy="8" r="4" class="blue"/><circle cx="62" cy="34" r="4" class="sea"/></g></g></svg>
+<svg x="67" y="258.84" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16" text-anchor="start">A fixed reference path rejected 600 valid proofs by</text></svg>
+<svg x="67" y="279.96" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16" text-anchor="start">elimination.</text></svg>
+<path d="M67 300.88h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="83" y="305.08" width="1" height="1" overflow="visible"><text class="blue em" font-size="16" text-anchor="start">Let different methods satisfy the same obligations.</text></svg>
+<path d="M25 344.36L57 344.36" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="25" cy="344.36" r="5.5" class="sea"/><circle cx="25" cy="344.36" r="3.6" class="page"/><circle cx="25" cy="344.36" r="2" class="blue"/>
+<svg x="67" y="349.36" width="1" height="1" overflow="visible"><text class="blue topic" font-size="18" text-anchor="start">Check dependencies</text></svg>
+<svg x="90%" y="343.36" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(0.66) translate(-36 -21)"><path d="M9 21L33 8L61 4M33 8L61 16M9 21L33 34" fill="none" class="pen" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><path d="M33 34L61 28M33 34L61 40" fill="none" class="river" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="9" cy="21" r="3" class="blue"/><circle cx="33" cy="8" r="3" class="blue"/><circle cx="61" cy="4" r="3" class="blue"/><circle cx="61" cy="16" r="3" class="blue"/><circle cx="61" cy="28" r="3" class="sea"/><circle cx="61" cy="40" r="3" class="sea"/><path d="M29 30L37 38M37 30L29 38" fill="none" class="pen" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></g></g></svg>
+<svg x="67" y="375.48" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16" text-anchor="start">One false step breaks its descendants’ support. Other</text></svg>
+<svg x="67" y="396.6" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16" text-anchor="start">branches can stand.</text></svg>
+<path d="M67 417.52h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="83" y="421.72" width="1" height="1" overflow="visible"><text class="blue em" font-size="16" text-anchor="start">Certify each branch on its own evidence.</text></svg>
+<rect class="band" width="100%" y="445" height="91"/>
+<path d="M25 441L25 457" fill="none" class="wire" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="25" cy="458" r="3" class="blue"/>
+<svg x="39" y="465.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="15.6" text-anchor="start">Controlled test</text></svg>
+<svg x="21" y="492.12" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16" text-anchor="start">The verifier kept all 1,200 valid proofs across both methods and</text></svg>
+<svg x="21" y="513.24" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16" text-anchor="start">rejected all 2,400 flawed ones.</text></svg>
+</g>
+<g class="layout l5">
+<g transform="translate(28 21) scale(0.75)"><path d="M7 12H9Q12 12 12 9V8Q12 5 15 5H17M12 10V16Q12 19 15 19H17M7 12A2.5 2.5 0 1 1 2 12A2.5 2.5 0 1 1 7 12M22 5a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0M22 19a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0" fill="none" class="pen" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/></g>
+<svg x="55" y="35.0" width="1" height="1" overflow="visible"><text class="blue caps" font-size="11.7" text-anchor="start">RESEARCH MAP</text></svg>
+<svg x="96%" y="35.0" width="1" height="1" overflow="visible"><text class="minor normal" font-size="13.5" text-anchor="end">3,600 submissions</text></svg>
+<svg x="50%" y="82.0" width="1" height="1" overflow="visible"><text class="ink heading" font-size="26" text-anchor="middle">How can a grader accept a different proof?</text></svg>
+<line x1="16.667%" y1="116" x2="83.333%" y2="116" class="wire" stroke-width="1.35"/>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><path d="M0 99L0 133" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/><circle cx="0" cy="99" r="5.5" class="sea"/><circle cx="0" cy="99" r="3.6" class="page"/><circle cx="0" cy="99" r="2" class="blue"/></svg>
+<svg x="16.667%" y="0" width="1" height="1" overflow="visible"><path d="M0 116V132" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="16.667%" y="0" width="1" height="1" overflow="visible"><circle cx="0" cy="132" r="2.2" class="sea"/></svg>
+<svg x="16.667%" y="165" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(1.12) translate(-36 -21)"><path d="M15 14H57M15 28H57" fill="none" class="pen" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="28" cy="14" r="4" class="sea"/><circle cx="44" cy="28" r="4" class="blue"/></g></g></svg>
+<svg x="16.667%" y="217.0" width="1" height="1" overflow="visible"><text class="blue topic" font-size="18.25" text-anchor="middle">Match the answer</text></svg>
+<svg x="16.667%" y="249.0" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="middle">1,800 flawed submissions</text></svg>
+<svg x="16.667%" y="269.1" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="middle">still reported the right</text></svg>
+<svg x="16.667%" y="289.2" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="middle">value.</text></svg>
+<svg x="16.667%" y="0" width="1" height="1" overflow="visible"><path d="M0 321v20m-5-5 5 5 5-5" fill="none" class="river" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="16.667%" y="369.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="15" text-anchor="middle">Check how each claim</text></svg>
+<svg x="16.667%" y="388.5" width="1" height="1" overflow="visible"><text class="blue em" font-size="15" text-anchor="middle">follows from its premises.</text></svg>
+<svg x="16.667%" y="0" width="1" height="1" overflow="visible"><path d="M0 432L0 446" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><circle cx="0" cy="132" r="2.2" class="sea"/></svg>
+<svg x="50%" y="165" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(1.12) translate(-36 -21)"><path d="M8 21H24C37 21 32 8 46 8H62" fill="none" class="pen" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><path d="M24 21C37 21 32 34 46 34H62" fill="none" class="river" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="8" cy="21" r="4" class="blue"/><circle cx="62" cy="8" r="4" class="blue"/><circle cx="62" cy="34" r="4" class="sea"/></g></g></svg>
+<svg x="50%" y="217.0" width="1" height="1" overflow="visible"><text class="blue topic" font-size="18.25" text-anchor="middle">Match one proof</text></svg>
+<svg x="50%" y="249.0" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="middle">A fixed reference path</text></svg>
+<svg x="50%" y="269.1" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="middle">rejected 600 valid proofs by</text></svg>
+<svg x="50%" y="289.2" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="middle">elimination.</text></svg>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><path d="M0 321v20m-5-5 5 5 5-5" fill="none" class="river" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="50%" y="369.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="15" text-anchor="middle">Let different methods</text></svg>
+<svg x="50%" y="388.5" width="1" height="1" overflow="visible"><text class="blue em" font-size="15" text-anchor="middle">satisfy the same</text></svg>
+<svg x="50%" y="408.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="15" text-anchor="middle">obligations.</text></svg>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><path d="M0 432L0 446" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="83.333%" y="0" width="1" height="1" overflow="visible"><path d="M0 116V132" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="83.333%" y="0" width="1" height="1" overflow="visible"><circle cx="0" cy="132" r="2.2" class="sea"/></svg>
+<svg x="83.333%" y="165" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(1.12) translate(-36 -21)"><path d="M9 21L33 8L61 4M33 8L61 16M9 21L33 34" fill="none" class="pen" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><path d="M33 34L61 28M33 34L61 40" fill="none" class="river" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="9" cy="21" r="3" class="blue"/><circle cx="33" cy="8" r="3" class="blue"/><circle cx="61" cy="4" r="3" class="blue"/><circle cx="61" cy="16" r="3" class="blue"/><circle cx="61" cy="28" r="3" class="sea"/><circle cx="61" cy="40" r="3" class="sea"/><path d="M29 30L37 38M37 30L29 38" fill="none" class="pen" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></g></g></svg>
+<svg x="83.333%" y="217.0" width="1" height="1" overflow="visible"><text class="blue topic" font-size="18.25" text-anchor="middle">Check dependencies</text></svg>
+<svg x="83.333%" y="249.0" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="middle">One false step breaks its</text></svg>
+<svg x="83.333%" y="269.1" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="middle">descendants’ support.</text></svg>
+<svg x="83.333%" y="289.2" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="middle">Other branches can stand.</text></svg>
+<svg x="83.333%" y="0" width="1" height="1" overflow="visible"><path d="M0 321v20m-5-5 5 5 5-5" fill="none" class="river" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="83.333%" y="369.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="15" text-anchor="middle">Certify each branch on its</text></svg>
+<svg x="83.333%" y="388.5" width="1" height="1" overflow="visible"><text class="blue em" font-size="15" text-anchor="middle">own evidence.</text></svg>
+<svg x="83.333%" y="0" width="1" height="1" overflow="visible"><path d="M0 432L0 446" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<line x1="16.667%" y1="446" x2="83.333%" y2="446" class="wire" stroke-width="1.35"/>
+<rect class="band" width="100%" y="460" height="76"/>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><path d="M0 446L0 460" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/><circle cx="0" cy="460" r="5.5" class="sea"/><circle cx="0" cy="460" r="3.6" class="page"/><circle cx="0" cy="460" r="2" class="blue"/></svg>
+<svg x="28" y="503" width="1" height="1" overflow="visible"><text class="blue em" font-size="14.8" text-anchor="start">Controlled test</text></svg>
+<svg x="25%" y="0" width="1" height="1" overflow="visible"><path d="M0 480L0 516" fill="none" class="wire" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="28%" y="493.0" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="start">The verifier kept all 1,200 valid proofs across both methods and</text></svg>
+<svg x="28%" y="513.1" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="start">rejected all 2,400 flawed ones.</text></svg>
+</g>
+<g class="layout l6">
+<g transform="translate(28 21) scale(0.75)"><path d="M7 12H9Q12 12 12 9V8Q12 5 15 5H17M12 10V16Q12 19 15 19H17M7 12A2.5 2.5 0 1 1 2 12A2.5 2.5 0 1 1 7 12M22 5a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0M22 19a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0" fill="none" class="pen" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/></g>
+<svg x="55" y="35.0" width="1" height="1" overflow="visible"><text class="blue caps" font-size="11.7" text-anchor="start">RESEARCH MAP</text></svg>
+<svg x="96%" y="35.0" width="1" height="1" overflow="visible"><text class="minor normal" font-size="13.5" text-anchor="end">3,600 submissions</text></svg>
+<svg x="50%" y="82.0" width="1" height="1" overflow="visible"><text class="ink heading" font-size="28" text-anchor="middle">How can a grader accept a different proof?</text></svg>
+<line x1="16.667%" y1="116" x2="83.333%" y2="116" class="wire" stroke-width="1.35"/>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><path d="M0 99L0 133" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/><circle cx="0" cy="99" r="5.5" class="sea"/><circle cx="0" cy="99" r="3.6" class="page"/><circle cx="0" cy="99" r="2" class="blue"/></svg>
+<svg x="16.667%" y="0" width="1" height="1" overflow="visible"><path d="M0 116V132" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="16.667%" y="0" width="1" height="1" overflow="visible"><circle cx="0" cy="132" r="2.2" class="sea"/></svg>
+<svg x="16.667%" y="165" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(1.12) translate(-36 -21)"><path d="M15 14H57M15 28H57" fill="none" class="pen" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="28" cy="14" r="4" class="sea"/><circle cx="44" cy="28" r="4" class="blue"/></g></g></svg>
+<svg x="16.667%" y="217.0" width="1" height="1" overflow="visible"><text class="blue topic" font-size="19.75" text-anchor="middle">Match the answer</text></svg>
+<svg x="16.667%" y="249.0" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16.5" text-anchor="middle">1,800 flawed submissions still</text></svg>
+<svg x="16.667%" y="271.11" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16.5" text-anchor="middle">reported the right value.</text></svg>
+<svg x="16.667%" y="0" width="1" height="1" overflow="visible"><path d="M0 321v20m-5-5 5 5 5-5" fill="none" class="river" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="16.667%" y="369.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="16.5" text-anchor="middle">Check how each claim</text></svg>
+<svg x="16.667%" y="390.45" width="1" height="1" overflow="visible"><text class="blue em" font-size="16.5" text-anchor="middle">follows from its premises.</text></svg>
+<svg x="16.667%" y="0" width="1" height="1" overflow="visible"><path d="M0 432L0 446" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><circle cx="0" cy="132" r="2.2" class="sea"/></svg>
+<svg x="50%" y="165" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(1.12) translate(-36 -21)"><path d="M8 21H24C37 21 32 8 46 8H62" fill="none" class="pen" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><path d="M24 21C37 21 32 34 46 34H62" fill="none" class="river" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="8" cy="21" r="4" class="blue"/><circle cx="62" cy="8" r="4" class="blue"/><circle cx="62" cy="34" r="4" class="sea"/></g></g></svg>
+<svg x="50%" y="217.0" width="1" height="1" overflow="visible"><text class="blue topic" font-size="19.75" text-anchor="middle">Match one proof</text></svg>
+<svg x="50%" y="249.0" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16.5" text-anchor="middle">A fixed reference path rejected</text></svg>
+<svg x="50%" y="271.11" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16.5" text-anchor="middle">600 valid proofs by</text></svg>
+<svg x="50%" y="293.22" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16.5" text-anchor="middle">elimination.</text></svg>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><path d="M0 321v20m-5-5 5 5 5-5" fill="none" class="river" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="50%" y="369.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="16.5" text-anchor="middle">Let different methods satisfy</text></svg>
+<svg x="50%" y="390.45" width="1" height="1" overflow="visible"><text class="blue em" font-size="16.5" text-anchor="middle">the same obligations.</text></svg>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><path d="M0 432L0 446" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="83.333%" y="0" width="1" height="1" overflow="visible"><path d="M0 116V132" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="83.333%" y="0" width="1" height="1" overflow="visible"><circle cx="0" cy="132" r="2.2" class="sea"/></svg>
+<svg x="83.333%" y="165" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(1.12) translate(-36 -21)"><path d="M9 21L33 8L61 4M33 8L61 16M9 21L33 34" fill="none" class="pen" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><path d="M33 34L61 28M33 34L61 40" fill="none" class="river" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="9" cy="21" r="3" class="blue"/><circle cx="33" cy="8" r="3" class="blue"/><circle cx="61" cy="4" r="3" class="blue"/><circle cx="61" cy="16" r="3" class="blue"/><circle cx="61" cy="28" r="3" class="sea"/><circle cx="61" cy="40" r="3" class="sea"/><path d="M29 30L37 38M37 30L29 38" fill="none" class="pen" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></g></g></svg>
+<svg x="83.333%" y="217.0" width="1" height="1" overflow="visible"><text class="blue topic" font-size="19.75" text-anchor="middle">Check dependencies</text></svg>
+<svg x="83.333%" y="249.0" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16.5" text-anchor="middle">One false step breaks its</text></svg>
+<svg x="83.333%" y="271.11" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16.5" text-anchor="middle">descendants’ support. Other</text></svg>
+<svg x="83.333%" y="293.22" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16.5" text-anchor="middle">branches can stand.</text></svg>
+<svg x="83.333%" y="0" width="1" height="1" overflow="visible"><path d="M0 321v20m-5-5 5 5 5-5" fill="none" class="river" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="83.333%" y="369.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="16.5" text-anchor="middle">Certify each branch on its</text></svg>
+<svg x="83.333%" y="390.45" width="1" height="1" overflow="visible"><text class="blue em" font-size="16.5" text-anchor="middle">own evidence.</text></svg>
+<svg x="83.333%" y="0" width="1" height="1" overflow="visible"><path d="M0 432L0 446" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<line x1="16.667%" y1="446" x2="83.333%" y2="446" class="wire" stroke-width="1.35"/>
+<rect class="band" width="100%" y="460" height="76"/>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><path d="M0 446L0 460" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/><circle cx="0" cy="460" r="5.5" class="sea"/><circle cx="0" cy="460" r="3.6" class="page"/><circle cx="0" cy="460" r="2" class="blue"/></svg>
+<svg x="28" y="503" width="1" height="1" overflow="visible"><text class="blue em" font-size="14.8" text-anchor="start">Controlled test</text></svg>
+<svg x="25%" y="0" width="1" height="1" overflow="visible"><path d="M0 480L0 516" fill="none" class="wire" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="28%" y="493.0" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16.5" text-anchor="start">The verifier kept all 1,200 valid proofs across both methods and</text></svg>
+<svg x="28%" y="515.11" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16.5" text-anchor="start">rejected all 2,400 flawed ones.</text></svg>
+</g>
+<g class="layout l7">
+<g transform="translate(28 21) scale(0.75)"><path d="M7 12H9Q12 12 12 9V8Q12 5 15 5H17M12 10V16Q12 19 15 19H17M7 12A2.5 2.5 0 1 1 2 12A2.5 2.5 0 1 1 7 12M22 5a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0M22 19a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0" fill="none" class="pen" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/></g>
+<svg x="55" y="35.0" width="1" height="1" overflow="visible"><text class="blue caps" font-size="11.7" text-anchor="start">RESEARCH MAP</text></svg>
+<svg x="96%" y="35.0" width="1" height="1" overflow="visible"><text class="minor normal" font-size="13.5" text-anchor="end">3,600 submissions</text></svg>
+<svg x="50%" y="82.0" width="1" height="1" overflow="visible"><text class="ink heading" font-size="30" text-anchor="middle">How can a grader accept a different proof?</text></svg>
+<line x1="16.667%" y1="116" x2="83.333%" y2="116" class="wire" stroke-width="1.35"/>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><path d="M0 99L0 133" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/><circle cx="0" cy="99" r="5.5" class="sea"/><circle cx="0" cy="99" r="3.6" class="page"/><circle cx="0" cy="99" r="2" class="blue"/></svg>
+<svg x="16.667%" y="0" width="1" height="1" overflow="visible"><path d="M0 116V132" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="16.667%" y="0" width="1" height="1" overflow="visible"><circle cx="0" cy="132" r="2.2" class="sea"/></svg>
+<svg x="16.667%" y="165" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(1.12) translate(-36 -21)"><path d="M15 14H57M15 28H57" fill="none" class="pen" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="28" cy="14" r="4" class="sea"/><circle cx="44" cy="28" r="4" class="blue"/></g></g></svg>
+<svg x="16.667%" y="217.0" width="1" height="1" overflow="visible"><text class="blue topic" font-size="20.25" text-anchor="middle">Match the answer</text></svg>
+<svg x="16.667%" y="249.0" width="1" height="1" overflow="visible"><text class="ink normal" font-size="17" text-anchor="middle">1,800 flawed submissions still</text></svg>
+<svg x="16.667%" y="271.78" width="1" height="1" overflow="visible"><text class="ink normal" font-size="17" text-anchor="middle">reported the right value.</text></svg>
+<svg x="16.667%" y="0" width="1" height="1" overflow="visible"><path d="M0 321v20m-5-5 5 5 5-5" fill="none" class="river" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="16.667%" y="369.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="17" text-anchor="middle">Check how each claim follows</text></svg>
+<svg x="16.667%" y="391.1" width="1" height="1" overflow="visible"><text class="blue em" font-size="17" text-anchor="middle">from its premises.</text></svg>
+<svg x="16.667%" y="0" width="1" height="1" overflow="visible"><path d="M0 432L0 446" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><circle cx="0" cy="132" r="2.2" class="sea"/></svg>
+<svg x="50%" y="165" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(1.12) translate(-36 -21)"><path d="M8 21H24C37 21 32 8 46 8H62" fill="none" class="pen" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><path d="M24 21C37 21 32 34 46 34H62" fill="none" class="river" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="8" cy="21" r="4" class="blue"/><circle cx="62" cy="8" r="4" class="blue"/><circle cx="62" cy="34" r="4" class="sea"/></g></g></svg>
+<svg x="50%" y="217.0" width="1" height="1" overflow="visible"><text class="blue topic" font-size="20.25" text-anchor="middle">Match one proof</text></svg>
+<svg x="50%" y="249.0" width="1" height="1" overflow="visible"><text class="ink normal" font-size="17" text-anchor="middle">A fixed reference path rejected 600</text></svg>
+<svg x="50%" y="271.78" width="1" height="1" overflow="visible"><text class="ink normal" font-size="17" text-anchor="middle">valid proofs by elimination.</text></svg>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><path d="M0 321v20m-5-5 5 5 5-5" fill="none" class="river" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="50%" y="369.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="17" text-anchor="middle">Let different methods satisfy the</text></svg>
+<svg x="50%" y="391.1" width="1" height="1" overflow="visible"><text class="blue em" font-size="17" text-anchor="middle">same obligations.</text></svg>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><path d="M0 432L0 446" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="83.333%" y="0" width="1" height="1" overflow="visible"><path d="M0 116V132" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="83.333%" y="0" width="1" height="1" overflow="visible"><circle cx="0" cy="132" r="2.2" class="sea"/></svg>
+<svg x="83.333%" y="165" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(1.12) translate(-36 -21)"><path d="M9 21L33 8L61 4M33 8L61 16M9 21L33 34" fill="none" class="pen" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><path d="M33 34L61 28M33 34L61 40" fill="none" class="river" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="9" cy="21" r="3" class="blue"/><circle cx="33" cy="8" r="3" class="blue"/><circle cx="61" cy="4" r="3" class="blue"/><circle cx="61" cy="16" r="3" class="blue"/><circle cx="61" cy="28" r="3" class="sea"/><circle cx="61" cy="40" r="3" class="sea"/><path d="M29 30L37 38M37 30L29 38" fill="none" class="pen" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></g></g></svg>
+<svg x="83.333%" y="217.0" width="1" height="1" overflow="visible"><text class="blue topic" font-size="20.25" text-anchor="middle">Check dependencies</text></svg>
+<svg x="83.333%" y="249.0" width="1" height="1" overflow="visible"><text class="ink normal" font-size="17" text-anchor="middle">One false step breaks its</text></svg>
+<svg x="83.333%" y="271.78" width="1" height="1" overflow="visible"><text class="ink normal" font-size="17" text-anchor="middle">descendants’ support. Other</text></svg>
+<svg x="83.333%" y="294.56" width="1" height="1" overflow="visible"><text class="ink normal" font-size="17" text-anchor="middle">branches can stand.</text></svg>
+<svg x="83.333%" y="0" width="1" height="1" overflow="visible"><path d="M0 321v20m-5-5 5 5 5-5" fill="none" class="river" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="83.333%" y="369.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="17" text-anchor="middle">Certify each branch on its own</text></svg>
+<svg x="83.333%" y="391.1" width="1" height="1" overflow="visible"><text class="blue em" font-size="17" text-anchor="middle">evidence.</text></svg>
+<svg x="83.333%" y="0" width="1" height="1" overflow="visible"><path d="M0 432L0 446" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<line x1="16.667%" y1="446" x2="83.333%" y2="446" class="wire" stroke-width="1.35"/>
+<rect class="band" width="100%" y="460" height="76"/>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><path d="M0 446L0 460" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/><circle cx="0" cy="460" r="5.5" class="sea"/><circle cx="0" cy="460" r="3.6" class="page"/><circle cx="0" cy="460" r="2" class="blue"/></svg>
+<svg x="28" y="503" width="1" height="1" overflow="visible"><text class="blue em" font-size="14.8" text-anchor="start">Controlled test</text></svg>
+<svg x="25%" y="0" width="1" height="1" overflow="visible"><path d="M0 480L0 516" fill="none" class="wire" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="28%" y="493.0" width="1" height="1" overflow="visible"><text class="ink normal" font-size="17" text-anchor="start">The verifier kept all 1,200 valid proofs across both methods and rejected all 2,400</text></svg>
+<svg x="28%" y="515.78" width="1" height="1" overflow="visible"><text class="ink normal" font-size="17" text-anchor="start">flawed ones.</text></svg>
+</g>
+</svg>
