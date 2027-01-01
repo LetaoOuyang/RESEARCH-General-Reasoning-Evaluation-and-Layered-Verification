@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/cover.webp" alt="Cover: General Reasoning Evaluation and Layered Verification" width="100%"></p>
+<p align="center"><picture><source media="(max-width: 645px), (min-width: 768px) and (max-width: 961px)" srcset="https://raw.githubusercontent.com/LetaoOuyang/RESEARCH-General-Reasoning-Evaluation-and-Layered-Verification/main/assets/cover-mobile.webp"><img src="assets/cover.webp" alt="Cover: General Reasoning Evaluation and Layered Verification" width="100%"></picture></p>
 
 # General Reasoning Evaluation and Layered Verification
 
@@ -8,22 +8,13 @@
 
 In a controlled test of 3,600 submissions, the certificate verifier I built **accepted all 1,200 valid proofs and rejected all 2,400 flawed submissions** without consulting a reference solution.
 
-<p><a name="research-map"></a><a href="https://theodore-ouyang-research-atlas.jiligualapiqiu.chatgpt.site/?study=proof-verification" title="Explore this study in the Research Atlas"><img src="assets/readme/research-map.svg" alt="How can a grader accept a different proof? 1,800 flawed submissions still reported the right value. Check how each claim follows from its premises. A fixed reference path rejected 600 valid proofs by elimination. Let different methods satisfy the same obligations. One false step breaks its descendants’ support. Other branches can stand. Certify each branch on its own evidence. The verifier kept all 1,200 valid proofs across both methods and rejected all 2,400 flawed ones." width="100%" height="536" align="top"></a><br>
-<a href="https://theodore-ouyang-research-atlas.jiligualapiqiu.chatgpt.site/?study=proof-verification&amp;step=R6#path" title="Trace the decision in the interactive atlas"><img src="assets/readme/atlas.svg" alt="Explore the interactive atlas · Expert review" width="100%" height="66" align="top"></a></p>
+<p><a name="research-map"></a><a href="https://theodore-ouyang-research-atlas.jiligualapiqiu.chatgpt.site/?study=proof-verification" title="Explore this study in the Research Atlas"><picture><source media="(max-width: 645px), (min-width: 768px) and (max-width: 961px)" srcset="https://raw.githubusercontent.com/LetaoOuyang/RESEARCH-General-Reasoning-Evaluation-and-Layered-Verification/main/assets/readme/research-map-mobile.svg"><img src="assets/readme/research-map.svg" alt="How can a grader accept a different proof? 1,800 flawed submissions still reported the right value. Check how each claim follows from its premises. A fixed reference path rejected 600 valid proofs by elimination. Let different methods satisfy the same obligations. One false step breaks its descendants’ support. Other branches can stand. Certify each branch on its own evidence. The verifier kept all 1,200 valid proofs across both methods and rejected all 2,400 flawed ones." width="100%" align="top"></picture></a><br>
+<a href="https://theodore-ouyang-research-atlas.jiligualapiqiu.chatgpt.site/?study=proof-verification&amp;step=R6#path" title="Trace the decision in the interactive atlas"><img src="assets/readme/atlas.svg" alt="Explore the interactive atlas · Expert review" width="54%" height="66" align="top"></a><a href="#argument-network" title="Full research map · 40 steps and 38 connections"><img src="assets/readme/outline.svg" alt="Full research map · 40 steps and 38 connections" width="46%" height="66" align="top"></a></p>
 
 <details>
 <summary>How much work still needs a specialist?</summary>
 
 I used a published first-error detection rate of **52.87%** as the screening sensitivity in a calculation. To keep false acceptance at 5%, specialists would still have to check about **89% of unflagged work** at random. That calculation gave the model a screening role and left disputed steps to specialists.
-
-</details>
-
-<details>
-<summary>Full research map · 40 steps and 38 connections</summary>
-
-<p><a href="assets/route.webp"><img src="assets/route.webp" alt="How can a grader accept a different proof? The full network links 40 steps of the argument. The accompanying research notes explain each connection." width="100%"></a></p>
-
-[Read the reasoning behind each connection](docs/research-route.md)
 
 </details>
 
@@ -57,6 +48,10 @@ The [same certificate template](docs/derivations.md#d6-the-certificate-template-
 **Rankings.** Suppose both models have zero false rejection and false acceptance rates bounded by $`\bar\alpha`$. A lead of $`g`$ over a rival scoring $`s_B`$ [certifies the ranking](docs/derivations.md#d2-when-a-lead-is-certified) exactly when $`\bar\alpha < g/(1-s_B)`$. A three-point lead requires a bound below 15% against an 80% score and below 6% against a 50% score.
 
 **Training.** The [policy model](docs/derivations.md#d9-what-a-policy-learns-from-a-grader) reweights trajectories by $`e^{\eta V}`$ for a binary acceptance verdict $`V`$. As $`\eta`$ grows, the score approaches 100%. True validity approaches the grader's positive predictive value under the starting policy. For this test mix the limit is **40%** with final-answer matching and **100%** with either of the other graders. Strict path matching loses the elimination route in the limit. Certificate verification retains both routes.
+
+<p><a name="argument-network"></a><a href="assets/route.webp"><picture><source media="(max-width: 645px), (min-width: 768px) and (max-width: 961px)" srcset="https://raw.githubusercontent.com/LetaoOuyang/RESEARCH-General-Reasoning-Evaluation-and-Layered-Verification/main/assets/readme/network.svg"><img src="assets/route.webp" alt="How can a grader accept a different proof? The full network links 40 steps of the argument. The accompanying research notes explain each connection." width="100%"></picture></a></p>
+
+[Read the reasoning behind each connection](docs/research-route.md) · [Explore the interactive map](https://theodore-ouyang-research-atlas.jiligualapiqiu.chatgpt.site/?study=proof-verification&view=map#path)
 
 ## From the test to weekly reviews
 
